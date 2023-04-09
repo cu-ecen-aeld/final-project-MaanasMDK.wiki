@@ -26,11 +26,11 @@ TBD: Mention any open source project content you intend to use with the project,
 [Gsteamer](https://gitlab.freedesktop.org/gstreamer/gstreamer)
 
 ## Source Code Organization
-TBD: Modify the content below:
+TBD: Modify the content below://////
 
 Buildroot or Yocto Repository will be hosted at [TBD]
 
-ApplicationX code will be hosted in in a repository at [TBD]
+ApplicationX code will be hosted in a repository at [TBD]
 
 We request X additional repositories for application Y and Z.
 
