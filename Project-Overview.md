@@ -6,6 +6,7 @@ We plan to use Yocto as our target build system.
 
 ## Hardware Platform
 We plan to use Raspberry Pi 3b+ as our Hardware Platform for this project. We plan to utilize 3 Raspberry Pi 3b+ boards borrowed from the University for the completion of the same.
+[Raspberry Pi 3b+](https://static.raspberrypi.org/files/product-briefs/Raspberry-Pi-Model-Bplus-Product-Brief.pdf)
 
 ## Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
