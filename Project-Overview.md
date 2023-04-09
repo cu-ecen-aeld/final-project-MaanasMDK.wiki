@@ -53,7 +53,7 @@ Yocto Repository will be hosted at [MMDK](Link)
 
 Application code will be hosted in a repository at [NT](Link)
 
-Kernel modules will be hosted at [KS](Link)
+Kernel modules will be hosted at [Khyati Satta](https://github.com/KhyatiSatta/final-project-KhyatiSatta)
 
 ## Group Overview
 
@@ -74,4 +74,5 @@ Nihal Thirunakarasu (Email : nith7308@colorado.edu)
 * MQTT setup and application code
 
 ## Schedule Page
-TBD: Include a link to the shared schedule wiki page below.
+
+[Project Schedule can be found here](https://github.com/users/KhyatiSatta/projects/5)
