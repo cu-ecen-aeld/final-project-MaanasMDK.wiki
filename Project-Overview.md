@@ -1,5 +1,5 @@
 ## Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+As part of the final project requirement, we are designing a camera-based motion detection system. On the server board, the video will be captured by a USB camera and streamed to the computing board using the GStreamer package over a socket connection. The computing board will then run the motion detection algorithm on the received video stream. When any motion is detected, using the MQTT protocol, the LED interfaced with the client board will be turned on.
 
 ## Target Build System
 We plan to use Yocto as our target build system.
@@ -9,38 +9,38 @@ We plan to use Raspberry Pi 3b+ as our Hardware Platform for this project. We pl
 [Raspberry Pi 3b+](https://static.raspberrypi.org/files/product-briefs/Raspberry-Pi-Model-Bplus-Product-Brief.pdf)
 
 ## Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+[Gsteamer](https://gitlab.freedesktop.org/gstreamer/gstreamer)
 
 ## Previously Discussed Content
-1. Custom linux image build using Yocto.
+1. Custom Linux image build using Yocto.
 2. Socket Programming
 3. Linux Device Driver
 
 ## New Content
-1. Building custom linux images for Raspberry Pi.
+1. Building custom Linux images for Raspberry Pi.
 2. Gstreamer
 3. Interfacing LED using GPIO.
 4. Interfacing Camera module.
 
 
 ## Shared Material
-[Gsteamer](https://gitlab.freedesktop.org/gstreamer/gstreamer)
+
 
 ## Source Code Organization
-TBD: Modify the content below://////
+TBD: Modify the content below:
 
 Buildroot or Yocto Repository will be hosted at [TBD]
 
 ApplicationX code will be hosted in a repository at [TBD]
 
-We request X additional repositories for application Y and Z.
+We request X additional repositories for applications Y and Z.
 
 ## Group Overview
 
 ### Team project members:
-Khyati Satta (Email : khyati.satta@colorado.edu)
+Khyati Satta (Email : khsa3466@colorado.edu)
 Maanas Makam Dileep Kumar (Email : mama9908@colorado.edu)
 Nihal Thirunakarasu (Email : nith7308@colorado.edu)
 
 ## Schedule Page
-TBD: Include link to shared schedule wiki page below.
+TBD: Include a link to the shared schedule wiki page below.
