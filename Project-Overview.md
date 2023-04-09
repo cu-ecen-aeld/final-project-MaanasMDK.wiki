@@ -11,14 +11,19 @@ We plan to use Raspberry Pi 3b+ as our Hardware Platform for this project. We pl
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
 
 ## Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+1. Custom linux image build using Yocto.
+2. Socket Programming
+3. Linux Device Driver
 
 ## New Content
 1. Building custom linux images for Raspberry Pi.
-2. Gsteamer
+2. Gstreamer
+3. Interfacing LED using GPIO.
+4. Interfacing Camera module.
+
 
 ## Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+[Gsteamer](https://gitlab.freedesktop.org/gstreamer/gstreamer)
 
 ## Source Code Organization
 TBD: Modify the content below:
