@@ -2,6 +2,11 @@
 This page helps you integrate a GPIO Device Driver using syscalls into your Yocto build and test it out by controlling an LED.
 
 # Links to References and Implementation
+1. [GPIO open source repository](https://github.com/Embetronicx/Tutorials/tree/master/Linux/Device_Driver/GPIO-in-Linux-Device-Driver)
+2. [Forked local repository](https://github.com/MaanasMDK/RPI_GPIO_Driver/tree/master/Linux/Device_Driver/GPIO-in-Linux-Device-Driver)
+3. [Load script for driver](https://github.com/MaanasMDK/RPI_GPIO_Driver/blob/master/Linux/Device_Driver/GPIO-in-Linux-Device-Driver/aesdgpio_load)
+4. [Unload script for driver](https://github.com/MaanasMDK/RPI_GPIO_Driver/blob/master/Linux/Device_Driver/GPIO-in-Linux-Device-Driver/aesdgpio_unload)
+5. [Recipe for GPIO driver](https://github.com/cu-ecen-aeld/final-project-MaanasMDK/blob/main/meta-aesd/recipes-gpio/gpio/gpio_git.bb)
 
 # Steps to setup the driver repository
 1. Fork from the driver repository from [here](https://github.com/Embetronicx/Tutorials/tree/master/Linux/Device_Driver/GPIO-in-Linux-Device-Driver).
