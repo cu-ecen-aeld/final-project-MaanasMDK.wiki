@@ -11,46 +11,16 @@ This page helps you integrate a GPIO Device Driver using syscalls into your Yoct
 # Steps to setup the driver repository
 1. Fork from the driver repository from [here](https://github.com/Embetronicx/Tutorials/tree/master/Linux/Device_Driver/GPIO-in-Linux-Device-Driver).
 
-2. Add the required customization to the code or add scripts to load/unload.
-The makefile to compile the aesdgpio.ko file is as follows.
-```
-# Example makefile from scull and reused from Assignment 8.
-# Comment/uncomment the following line to disable/enable debugging
-#DEBUG = y
+2. See reference commit at https://github.com/Embetronicx/Tutorials/commit/e225a9ef8ba02afbcf4790d57f78fefba5fd86c7 for changes including:
+ * Adding a load and unload script to load and unload at startup.  This could alternatively be placed in your rootfs overlay
+ * Modifying the build script to **TODO: explain motiviation/what happened before modifying when attempting to build**
 
-# Add your debugging flag (or not) to CFLAGS
-ifeq ($(DEBUG),y)
-  DEBFLAGS = -O -g -DSCULL_DEBUG # "-O" is needed to expand inlines
-else
-  DEBFLAGS = -O2
-endif
-
-EXTRA_CFLAGS += $(DEBFLAGS)
-
-ifneq ($(KERNELRELEASE),)
-# call from kernel build system
-obj-m	:= aesdgpio.o
-aesdgpio-y := main.o
-else
-
-KERNELDIR ?= /lib/modules/$(shell uname -r)/build
-PWD       := $(shell pwd)
-
-modules:
-	$(MAKE) -C $(KERNELDIR) M=$(PWD) modules
-
-endif
-
-clean:
-	rm -rf *.o *~ core .depend .*.cmd *.ko *.mod.c .tmp_versions
-```
-3. Look at the load and unload scripts from the links in implementation if needed.
-
-4. Create a recipe linked to the forked repository and build your Yocto image with this recipe.
+3. Create a recipe linked to the forked repository and build your Yocto image with this recipe.
+  * See example recipe at **TODO: insert link to recipe**
 
 # Testing GPIO driver on the target
 
-1. Load the driver using insmod.
+1. Load the driver using insmod.  **TODO: replace with modprobe so this will work on different kernel releases**
 ```
 insmod /lib/modules/5.15.34-v8/aesdgpio.ko
 ```
