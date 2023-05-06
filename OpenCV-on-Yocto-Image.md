@@ -12,8 +12,13 @@ Add the packages necessary for OpenCV into the core-image-aesd.bb file. The open
 IMAGE_INSTALL:append = " opencv libopencv-core libopencv-imgproc"
 ```
 
-# Recipe modifications for loading the OpenCV application
-1. Yocto requires package config within the recipe to be able to successfully compile the OpenCV application. Add this using the inherit, DEPENDS and RDEPENDS_${PN} variables. Include any other RDEPENDS libraries as you seem fit based on your application.
+# Recipe modifications for loading an OpenCV application
+
+The OpenCV application will vary based on your final project.  An example implementation for the project at **TODO: Add link to the final project overview page** can be found at **TODO: Add link to source for aesd_opencv_file application** with recipe at **TODO: Add link to recipe**.  This application **TODO: describe what the application does at a high level**
+
+The steps below outline the changes to build your custom Yocto OpenCV application.
+
+1. Yocto requires package config within the recipe to be able to successfully compile the OpenCV application. Add this using the `inherit`, `DEPENDS` and `RDEPENDS_${PN}` variables. Include any other `RDEPENDS` libraries as you seem fit based on your application.
 ```
 inherit pkgconfig
 DEPENDS = "pkgconfig opencv"
