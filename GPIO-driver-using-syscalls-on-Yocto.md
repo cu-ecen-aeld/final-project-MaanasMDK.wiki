@@ -13,16 +13,16 @@ This page helps you integrate a GPIO Device Driver using syscalls into your Yoct
 
 2. See reference commit at https://github.com/Embetronicx/Tutorials/commit/e225a9ef8ba02afbcf4790d57f78fefba5fd86c7 for changes including:
  * Adding a load and unload script to load and unload at startup.  This could alternatively be placed in your rootfs overlay
- * Modifying the build script to **TODO: explain motiviation/what happened before modifying when attempting to build**
+ * Modifying the build script to align with the makefile.
 
 3. Create a recipe linked to the forked repository and build your Yocto image with this recipe.
-  * See example recipe at **TODO: insert link to recipe**
+  * See example recipe at [here](https://github.com/cu-ecen-aeld/final-project-MaanasMDK/blob/main/meta-aesd/recipes-gpio/gpio/gpio_git.bb).
 
 # Testing GPIO driver on the target
 
-1. Load the driver using insmod.  **TODO: replace with modprobe so this will work on different kernel releases**
+1. Load the driver using modprobe. 
 ```
-insmod /lib/modules/5.15.34-v8/aesdgpio.ko
+modprobe aesdgpio.ko
 ```
 2. Check if driver is loaded using lsmod
 <img width="768" alt="image" src="https://user-images.githubusercontent.com/89494511/235792333-5bc4ce70-37fa-47ea-96ff-b743bb3ee5e0.png">
